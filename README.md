@@ -15,14 +15,14 @@
 
 I've spent 15+ years building production software, from Windows Mobile at **Microsoft** to payments at **Autodesk** and **PayPal**. Today I build multi-cloud microservices at **Citrix**.
 
-- 🏗️ **Day job:** Go and Python microservices using gRPC, running on Kubernetes (AKS/EKS) across AWS and Azure, with Redis, Cosmos DB, and Terraform
+- 🏗️ **Day job:** Go and Python microservices using gRPC, running on Kubernetes (AKS/EKS/GKE) across AWS, Azure, and Google Cloud, with Redis, Cosmos DB, and Terraform
 - 🤖 **After hours:** AI agents and native apps, including vision-driven browser automation, real-time audio transcription, and a SwiftUI macOS client
 - 💳 **Background:** payment processing, auth, and high-traffic backend services
 
 ### Tech I work with
 
 **Languages:** Go · Python · TypeScript · Swift · Rust · C#
-**Cloud & infra:** Kubernetes · Docker · Terraform · AWS · Azure · GCP/Firebase
+**Cloud & infra:** Kubernetes · Docker · Terraform · AWS · Azure · Google Cloud (GKE, Firebase)
 **Data:** PostgreSQL · Redis · Cosmos DB · MongoDB · Firestore
 **Interfaces:** gRPC · REST · WebSockets
 
