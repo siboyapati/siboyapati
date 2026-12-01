@@ -23,21 +23,6 @@
 **Data:** PostgreSQL · Redis · Cosmos DB · MongoDB · Firestore
 **Interfaces:** gRPC · REST · WebSockets
 
-<details>
-<summary><b>Career timeline</b></summary>
-
-| Years | Company | Role |
-| --- | --- | --- |
-| 2021 – present | Citrix | Sr. Staff Software Engineer |
-| 2017 – 2021 | PayPal | Sr. Software Engineer |
-| 2016 – 2017 | Autodesk | Tech Lead & Staff Software Engineer |
-| 2014 – 2016 | Agero | Senior Application Developer |
-| 2011 – 2014 | Schneider Electric | Senior Application Developer |
-| 2010 – 2011 | IBM / Bank of America | Senior Application Developer |
-| 2008 – 2010 | Microsoft | Software Engineer (Windows CE / Windows Mobile) |
-
-</details>
-
 ---
 
 <p align="center"><i>Most of my work happens in private repos. Feel free to reach out on LinkedIn.</i></p>
