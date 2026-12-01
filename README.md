@@ -17,7 +17,6 @@ I've spent 15+ years building production software, from Windows Mobile at **Micr
 
 - 🏗️ **Day job:** Go and Python microservices using gRPC, running on Kubernetes (AKS/EKS/GKE) across AWS, Azure, and Google Cloud, with Redis, Cosmos DB, and Terraform
 - 🤖 **After hours:** AI agents and native apps, including vision-driven browser automation, real-time audio transcription, and a SwiftUI macOS client
-- 💳 **Background:** payment processing, auth, and high-traffic backend services
 
 ### Tech I work with
 
