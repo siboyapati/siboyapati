@@ -19,14 +19,6 @@ I've spent 15+ years building production software, from Windows Mobile at **Micr
 - 🤖 **After hours:** AI agents and native apps, including vision-driven browser automation, real-time audio transcription, and a SwiftUI macOS client
 - 💳 **Background:** payment processing, auth, and high-traffic backend services
 
-### Featured projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**AutoApply**](https://github.com/siboyapati/computer-use) | Vision-driven AI agent that parses a resume, opens a live cloud browser, and fills out ATS job applications. It pauses for human review before submitting. | TypeScript · LLMs · Chrome extension |
-| [**Healthcare Rx System**](https://github.com/siboyapati/cvs) | Full-stack system for managing patients, physicians, and prescriptions, with role-based access control and analytics | Go · React · PostgreSQL · Docker |
-| [**WeatherService**](https://github.com/siboyapati/WeatherService) | HTTP forecast service built on the National Weather Service API, with clean architecture and graceful shutdown | Go · Docker |
-
 ### Tech I work with
 
 **Languages:** Go · Python · TypeScript · Swift · Rust · C#
