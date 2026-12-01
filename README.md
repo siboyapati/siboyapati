@@ -18,9 +18,9 @@
 
 ### Tech I work with
 
-**Languages:** Go · Python · TypeScript · Swift · Rust · C#
-**Cloud & infra:** Kubernetes · Docker · Terraform · AWS · Azure · Google Cloud (GKE, Firebase)
-**Data:** PostgreSQL · Redis · Cosmos DB · MongoDB · Firestore
+**Languages:** Go · Python · TypeScript · Swift · Rust · C#<br/>
+**Cloud & infra:** Kubernetes · Docker · Terraform · AWS · Azure · Google Cloud (GKE, Firebase)<br/>
+**Data:** PostgreSQL · Redis · Cosmos DB · MongoDB · Firestore<br/>
 **Interfaces:** gRPC · REST · WebSockets
 
 ---
