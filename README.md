@@ -13,8 +13,6 @@
 
 ### About me
 
-I've spent 15+ years building production software, from Windows Mobile at **Microsoft** to payments at **Autodesk** and **PayPal**. Today I build multi-cloud microservices at **Citrix**.
-
 - 🏗️ **Day job:** Go and Python microservices using gRPC, running on Kubernetes (AKS/EKS/GKE) across AWS, Azure, and Google Cloud, with Redis, Cosmos DB, and Terraform
 - 🤖 **After hours:** AI agents and native apps, including vision-driven browser automation, real-time audio transcription, and a SwiftUI macOS client
 
